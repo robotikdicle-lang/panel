@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DÜ Robotik Yönetim Paneli</title>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Segoe UI', sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        .loader { border: 4px solid rgba(249, 115, 22, 0.2); border-left-color: #f97316; border-radius: 50%; width: 45px; height: 45px; animation: spin 1s linear infinite; margin-bottom: 20px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+    <script>
+        // KAPTAN: AŞAĞIDAKİ LİNKİ KENDİ GOOGLE APPS SCRIPT (EXEC) LİNKİN İLE DEĞİŞTİR!
+        var yonlendirilecekUrl = "https://script.google.com/macros/s/AKfycbyDkgzXp8Ejj2_KHK8xdXT7soG_V_vnYUJXPVUcw5Et5ChT5FOHKv_YaEiZEaHVsUKqgQ/exec";
+        
+        window.onload = function() {
+            setTimeout(function() {
+                window.location.href = yonlendirilecekUrl;
+            }, 800); // 0.8 saniyelik şık bir geçiş efekti
+        };
+    </script>
+</head>
+<body>
+    <div class="loader"></div>
+    <h2 style="margin:0; font-size: 24px; letter-spacing: 1px;">DÜ ROBOTİK</h2>
+    <p style="color: #94a3b8; font-size: 14px; margin-top: 10px;">Yönetim paneline güvenli giriş yapılıyor...</p>
+</body>
+</html>
